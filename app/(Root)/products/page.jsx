@@ -2,9 +2,9 @@ import { Suspense } from "react";
 import ProductsContainer from "@/components/ProductsContainer";
 
 export const metadata = {
-  title: "فروشگاه | دافولی",
+  title: "فروشگاه | دیفیا",
   description:
-    "خرید آنلاین محصولات آرایشی، مراقبت پوست و مو، عطر و ادکلن و اکسسوری از دافولی.",
+    "خرید آنلاین محصولات آرایشی، مراقبت پوست و مو، عطر و ادکلن و اکسسوری از دیفیا.",
 };
 
 export default function ProductsPage() {
@@ -17,7 +17,7 @@ export default function ProductsPage() {
 
         <div className="mb-10">
           <p className="mb-3 text-sm font-bold text-[#D96C8A]">
-            فروشگاه دافولی
+            فروشگاه دیفیا
           </p>
 
           <h1 className="text-3xl font-extrabold text-[#111111] md:text-4xl">

@@ -19,12 +19,12 @@ export async function generateMetadata({ params }) {
 
   if (!product) {
     return {
-      title: "محصول پیدا نشد | دافولی",
+      title: "محصول پیدا نشد | دیفیا",
     };
   }
 
   return {
-    title: `${product.name} | دافولی`,
+    title: `${product.name} | دیفیا`,
     description: product.description,
   };
 }

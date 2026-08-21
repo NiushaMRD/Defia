@@ -1,8 +1,8 @@
 import Brandss from "@/components/Brandss";
 
 export const metadata = {
-  title: "برندها | دافولی",
-  description: "برندهای محبوب و معتبر دافولی",
+  title: "برندها | دیفیا",
+  description: "برندهای محبوب و معتبر دیفیا",
 };
 
 export default function BrandsPage() {

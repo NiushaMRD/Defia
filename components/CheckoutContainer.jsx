@@ -46,7 +46,7 @@ export default function CheckoutContainer() {
       setSubmitting(true);
 
       const savedOrders =
-        localStorage.getItem("daafoli_orders");
+        localStorage.getItem("difia_orders");
 
       let orders = [];
 
@@ -95,12 +95,12 @@ export default function CheckoutContainer() {
       orders.push(order);
 
       localStorage.setItem(
-        "daafoli_orders",
+        "difia_orders",
         JSON.stringify(orders)
       );
 
       // پاک کردن سبد خرید
-      localStorage.removeItem("daafoli_cart");
+      localStorage.removeItem("difia_cart");
 
       // اطلاع‌رسانی به هدر و سایر بخش‌ها
       window.dispatchEvent(
@@ -153,7 +153,7 @@ export default function CheckoutContainer() {
     const checkUser = () => {
       try {
         const savedUser =
-          localStorage.getItem("daafoli_user");
+          localStorage.getItem("difia_user");
 
         if (!savedUser) {
           setUser(null);
@@ -226,7 +226,7 @@ export default function CheckoutContainer() {
   useEffect(() => {
     try {
       const savedCart =
-        localStorage.getItem("daafoli_cart");
+        localStorage.getItem("difia_cart");
 
       if (savedCart) {
         const parsedCart = JSON.parse(savedCart);
@@ -425,7 +425,7 @@ export default function CheckoutContainer() {
                   }))
                 }
                 placeholder="نام و نام خانوادگی"
-                className="h-12 w-full rounded-2xl border border-[#E8DDE2] bg-white px-4 text-sm outline-none transition focus:border-[#D96C8A]"
+                className="h-12 w-full rounded-2xl  text-black border border-[#E8DDE2] bg-white px-4 text-sm outline-none transition focus:border-[#D96C8A]"
               />
 
             </div>
@@ -446,7 +446,7 @@ export default function CheckoutContainer() {
                   }))
                 }
                 placeholder="09xxxxxxxxx"
-                className="h-12 w-full rounded-2xl border border-[#E8DDE2] bg-white px-4 text-sm outline-none transition focus:border-[#D96C8A]"
+                className="h-12 w-full rounded-2xl border  text-black border-[#E8DDE2] bg-white px-4 text-sm outline-none transition focus:border-[#D96C8A]"
               />
 
             </div>
@@ -467,7 +467,7 @@ export default function CheckoutContainer() {
                   }))
                 }
                 placeholder="آدرس کامل خود را وارد کنید..."
-                className="w-full resize-none rounded-2xl border border-[#E8DDE2] bg-white p-4 text-sm leading-7 outline-none transition focus:border-[#D96C8A]"
+                className="w-full resize-none rounded-2xl border border-[#E8DDE2] text-black bg-white p-4 text-sm leading-7 outline-none transition focus:border-[#D96C8A]"
               />
 
             </div>
@@ -488,7 +488,7 @@ export default function CheckoutContainer() {
                   }))
                 }
                 placeholder="کد پستی"
-                className="h-12 w-full rounded-2xl border border-[#E8DDE2] bg-white px-4 text-sm outline-none transition focus:border-[#D96C8A]"
+                className="h-12 w-full  text-black rounded-2xl border border-[#E8DDE2] bg-white px-4 text-sm outline-none transition focus:border-[#D96C8A]"
               />
 
             </div>

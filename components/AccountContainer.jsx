@@ -13,8 +13,8 @@ import LoginForm from "./LoginForm";
 import RegisterForm from "./RegisterForm";
 import AccountProfile from "./AccountProfile";
 
-const CURRENT_USER_KEY = "daafoli_user";
-const USERS_KEY = "daafoli_users";
+const CURRENT_USER_KEY = "difia_user";
+const USERS_KEY = "difia_users";
 
 export default function AccountContainer() {
     const searchParams = useSearchParams();

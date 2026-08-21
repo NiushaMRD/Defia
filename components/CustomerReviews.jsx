@@ -32,7 +32,7 @@ export default function CustomerReviews() {
         <div className="mb-10 text-center">
 
           <h2 className="text-3xl font-extrabold text-[#111111]">
-            نظر مشتریان دافولی
+            نظر مشتریان دیفیا
           </h2>
 
           <p className="mt-3 text-[#444444]">

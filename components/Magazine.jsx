@@ -42,11 +42,11 @@ export default function Magazine() {
         <div className="mx-auto max-w-7xl text-center">
 
           <span className="text-sm font-bold text-[#D96C8A]">
-            مجله دافولی
+            مجله دیفیا
           </span>
 
           <h1 className="mt-5 text-5xl font-black leading-tight text-[#111111] md:text-7xl">
-            چگونه داف باشیم؟!
+           استایل مخصوص من چیست؟
           </h1>
 
           <p className="mx-auto mt-6 max-w-2xl text-sm leading-8 text-[#444444] md:text-base">

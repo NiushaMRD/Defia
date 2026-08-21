@@ -36,7 +36,7 @@ export default function ProductsContainer() {
   useEffect(() => {
     try {
       const savedWishlist =
-        localStorage.getItem("daafoli_wishlist");
+        localStorage.getItem("difia_wishlist");
 
       if (!savedWishlist) return;
 
@@ -61,7 +61,7 @@ export default function ProductsContainer() {
   useEffect(() => {
     try {
       localStorage.setItem(
-        "daafoli_wishlist",
+        "difia_wishlist",
         JSON.stringify(wishlist)
       );
 
@@ -108,7 +108,7 @@ export default function ProductsContainer() {
   useEffect(() => {
     try {
       const savedCart =
-        localStorage.getItem("daafoli_cart");
+        localStorage.getItem("difia_cart");
 
       if (!savedCart) {
         setCart([]);
@@ -169,7 +169,7 @@ export default function ProductsContainer() {
   useEffect(() => {
     try {
       localStorage.setItem(
-        "daafoli_cart",
+        "difia_cart",
         JSON.stringify(cart)
       );
 

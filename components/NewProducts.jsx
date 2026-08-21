@@ -59,7 +59,7 @@ export default function NewProducts() {
             </h2>
 
             <p className="mt-2 text-[#444444]">
-              تازه‌ترین محصولات اضافه شده به دافولی
+              تازه‌ترین محصولات اضافه شده به دیفیا
             </p>
 
           </div>

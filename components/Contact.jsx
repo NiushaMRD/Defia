@@ -28,14 +28,14 @@ const contactMethods = [
   {
     icon: Send,
     title: "اینستاگرام",
-    value: "@daafoli",
-    href: "https://instagram.com/daafoli",
+    value: "@difia",
+    href: "https://instagram.com/difia",
   },
   {
     icon: Mail,
     title: "ایمیل",
-    value: "hello@daafoli.ir",
-    href: "mailto:hello@daafoli.ir",
+    value: "hello@difia.ir",
+    href: "mailto:hello@difia.ir",
   },
 ];
 
@@ -46,12 +46,12 @@ const faqs = [
       "بعد از ثبت سفارش، اطلاعات مربوط به وضعیت سفارش برای شما ارسال می‌شود و می‌توانید از بخش سفارش‌های حساب کاربری آن را پیگیری کنید.",
   },
   {
-    question: "چطور می‌توانم با پشتیبانی دافولی تماس بگیرم؟",
+    question: "چطور می‌توانم با پشتیبانی دیفیا تماس بگیرم؟",
     answer:
-      "می‌توانید از طریق تماس تلفنی، واتساپ، اینستاگرام یا ایمیل با تیم دافولی در ارتباط باشید.",
+      "می‌توانید از طریق تماس تلفنی، واتساپ، اینستاگرام یا ایمیل با تیم دیفیا در ارتباط باشید.",
   },
   {
-    question: "آیا محصولات دافولی قابل مرجوعی هستند؟",
+    question: "آیا محصولات دیفیا قابل مرجوعی هستند؟",
     answer:
       "شرایط مرجوعی برای هر سفارش بر اساس قوانین فروشگاه مشخص می‌شود. برای اطلاع دقیق‌تر می‌توانید با پشتیبانی تماس بگیرید.",
   },
@@ -75,7 +75,7 @@ export default function Contact() {
       <section className="px-5 pb-16 pt-20 md:pb-24 md:pt-28">
         <div className="mx-auto max-w-4xl text-center">
           <span className="text-sm font-bold text-[#8F183D]">
-            تماس با دافولی
+            تماس با دیفیا
           </span>
 
           <h1 className="mt-5 text-5xl font-black leading-[1.3] md:text-7xl">
@@ -87,7 +87,7 @@ export default function Contact() {
 
           <p className="mx-auto mt-6 max-w-2xl text-base leading-9 text-[#333333] md:text-lg">
             سوالی داری، پیشنهادی به ذهنت رسیده یا فقط می‌خوای با
-            دافولی حرف بزنی؟ ما اینجاییم که صدات رو بشنویم.
+            دیفیا حرف بزنی؟ ما اینجاییم که صدات رو بشنویم.
           </p>
         </div>
       </section>
@@ -233,7 +233,7 @@ export default function Contact() {
           <div className="rounded-[2.5rem] bg-[#8F183D] p-8 text-white md:p-10">
 
             <h2 className="text-3xl font-black">
-              دافولی همیشه اینجاست.
+              دیفیا همیشه اینجاست.
             </h2>
 
             <p className="mt-5 leading-8 text-white">
@@ -275,8 +275,8 @@ export default function Contact() {
                   </h3>
 
                   <p className="mt-2 leading-7 text-white">
-                    تهران، خیابان دافولی، کوچه زیبایی،
-                    پلاک ۲۴؛ دفتر مرکزی خیالی دافولی!
+                    تهران، خیابان دیفیا، کوچه زیبایی،
+                    پلاک ۲۴؛ دفتر مرکزی خیالی دیفیا!
                   </p>
                 </div>
 
@@ -286,7 +286,7 @@ export default function Contact() {
 
             <div className="mt-10 border-t border-white/20 pt-8">
               <p className="font-bold">
-                با ما همیشه و همه جا داف باشید
+                 زیبایی با امضای خودت
               </p>
             </div>
 

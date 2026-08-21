@@ -63,7 +63,7 @@ export default function ProductsSection() {
             </h2>
 
             <p className="mt-2 text-[#eda9db]">
-              محبوب‌ترین انتخاب‌های کاربران دافولی
+              محبوب‌ترین انتخاب‌های کاربران دیفیا
             </p>
 
           </div>

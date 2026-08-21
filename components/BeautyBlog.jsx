@@ -42,7 +42,7 @@ export default function BeautyBlog() {
           <div>
 
             <h2 className="text-3xl font-extrabold text-[#111111]">
-              مجله زیبایی دافولی
+              مجله زیبایی دیفیا
             </h2>
 
             <p className="mt-2 text-[#444444]">

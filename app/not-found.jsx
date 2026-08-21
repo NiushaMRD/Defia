@@ -15,7 +15,7 @@ export default function NotFound() {
         </h1>
 
         <p className="mt-4 text-[#444444]">
-          این آدرس در فروشگاه دافولی وجود ندارد.
+          این آدرس در فروشگاه دیفیا وجود ندارد.
         </p>
 
         <Link

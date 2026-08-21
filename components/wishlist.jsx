@@ -16,7 +16,7 @@ export default function WishlistPage() {
     const loadWishlist = () => {
       try {
         const savedWishlist =
-          localStorage.getItem("daafoli_wishlist");
+          localStorage.getItem("difia_wishlist");
 
         if (!savedWishlist) {
           setWishlistIds([]);
@@ -44,7 +44,7 @@ export default function WishlistPage() {
     const loadCart = () => {
       try {
         const savedCart =
-          localStorage.getItem("daafoli_cart");
+          localStorage.getItem("difia_cart");
 
         if (!savedCart) {
           setCart([]);
@@ -86,11 +86,11 @@ export default function WishlistPage() {
     };
 
     const handleStorage = (event) => {
-      if (event.key === "daafoli_wishlist") {
+      if (event.key === "difia_wishlist") {
         loadWishlist();
       }
 
-      if (event.key === "daafoli_cart") {
+      if (event.key === "difia_cart") {
         loadCart();
       }
     };
@@ -149,7 +149,7 @@ export default function WishlistPage() {
       );
 
       localStorage.setItem(
-        "daafoli_wishlist",
+        "difia_wishlist",
         JSON.stringify(newIds)
       );
 
@@ -208,7 +208,7 @@ export default function WishlistPage() {
       }
 
       localStorage.setItem(
-        "daafoli_cart",
+        "difia_cart",
         JSON.stringify(newCart)
       );
 

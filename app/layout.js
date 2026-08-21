@@ -1,9 +1,9 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "دافولی | با ما همیشه و همه جا داف باشید",
+  title: "زیبایی با امضای خودت",
   description:
-    "دافولی؛ فروشگاه آنلاین لوازم آرایشی، مراقبت پوست و مو، عطر و ادکلن و اکسسوری.",
+    " فروشگاه آنلاین لوازم آرایشی، مراقبت پوست و مو، عطر و ادکلن و اکسسوری دیفیا",
 };
 
 export default function RootLayout({ children }) {

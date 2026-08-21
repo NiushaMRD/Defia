@@ -22,12 +22,12 @@ export async function generateMetadata({ params }) {
 
   if (!article) {
     return {
-      title: "مقاله پیدا نشد | دافولی",
+      title: "مقاله پیدا نشد | دیفیا",
     };
   }
 
   return {
-    title: `${article.title} | مجله دافولی`,
+    title: `${article.title} | مجله دیفیا`,
     description: article.excerpt,
   };
 }
@@ -112,7 +112,7 @@ export default async function ArticlePage({ params }) {
           <p className="text-lg leading-[2.2] text-[#222222]">
             دنیای زیبایی همیشه در حال تغییر است و هر فصل ترندهای
             جدیدی وارد دنیای میکاپ، مراقبت پوست و استایل می‌شوند.
-            در این مقاله از مجله دافولی با جدیدترین نکات و
+            در این مقاله از مجله دیفیا با جدیدترین نکات و
             ترندهای مرتبط با این موضوع آشنا می‌شویم.
           </p>
 
@@ -128,7 +128,7 @@ export default async function ArticlePage({ params }) {
           </p>
 
           <h2 className="mt-12 text-2xl font-black text-[#111111]">
-            دافولی چه پیشنهادی دارد؟
+            دیفیا چه پیشنهادی دارد؟
           </h2>
 
           <p className="mt-5 text-base leading-[2.2] text-[#333333]">

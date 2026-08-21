@@ -75,7 +75,7 @@ export default function Header() {
     const updateCartCount = () => {
       try {
         const savedCart =
-          localStorage.getItem("daafoli_cart");
+          localStorage.getItem("difia_cart");
 
         if (!savedCart) {
           setCartCount(0);
@@ -141,7 +141,7 @@ export default function Header() {
     const updateWishlistCount = () => {
       try {
         const savedWishlist =
-          localStorage.getItem("daafoli_wishlist");
+          localStorage.getItem("difia_wishlist");
 
         if (!savedWishlist) {
           setWishlistCount(0);
@@ -223,7 +223,7 @@ export default function Header() {
 
                 <Image
                   src="/ww.png"
-                  alt="Daafoli"
+                  alt="Difia"
                   width={48}
                   height={48}
                   priority
@@ -232,11 +232,11 @@ export default function Header() {
                 <div className="hidden md:block">
 
                   <h1 className="text-xl font-extrabold text-[#111111]">
-                    دافولی
+                    دیفیا
                   </h1>
 
                   <p className="text-xs text-[#0a0a0a]">
-                    با ما همیشه داف باشید
+                     زیبایی با امضای خودت
                   </p>
 
                 </div>
@@ -437,7 +437,7 @@ export default function Header() {
         <div className="flex items-center justify-between border-b border-[#E8DDE2] p-5">
 
           <h2 className="text-xl font-bold">
-            Daafoli
+            Difia
           </h2>
 
           <button

@@ -52,7 +52,7 @@ export default function AccountProfile({
 
                                 <h1 className="mt-1 text-xl font-extrabold text-[#111111]">
                                     {user?.name ||
-                                        "کاربر دافولی"}
+                                        "کاربر دیفیا"}
                                 </h1>
 
                                 <div className="mt-2 flex items-center gap-2 text-sm text-gray-500">

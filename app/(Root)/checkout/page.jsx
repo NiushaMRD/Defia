@@ -10,7 +10,7 @@ export default function CheckoutPage() {
         <div className="mb-10">
 
           <p className="mb-2 text-sm font-medium text-[#D96C8A]">
-            Daafoli
+            Difia
           </p>
 
           <h1 className="text-3xl font-extrabold text-[#111111] md:text-4xl">

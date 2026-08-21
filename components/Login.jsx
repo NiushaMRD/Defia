@@ -35,7 +35,7 @@ export default function LoginPage() {
       };
 
       localStorage.setItem(
-        "daafoli_user",
+        "difia_user",
         JSON.stringify(user)
       );
 

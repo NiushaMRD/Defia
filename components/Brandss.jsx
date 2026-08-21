@@ -45,7 +45,7 @@ export default function Brands() {
       <div className="mb-12 text-center">
 
         <span className="text-sm font-bold text-[#D96C8A]">
-          Daafoli Brands
+          Difia Brands
         </span>
 
         <h1 className="mt-3 text-3xl font-extrabold text-[#111111] md:text-5xl">
@@ -53,7 +53,7 @@ export default function Brands() {
         </h1>
 
         <p className="mx-auto mt-4 max-w-xl text-sm leading-7 text-[#444444] md:text-base">
-          برند مورد علاقه‌ات را پیدا کن و محصولاتش را در دافولی ببین.
+          برند مورد علاقه‌ات را پیدا کن و محصولاتش را در دیفیا ببین.
         </p>
 
       </div>

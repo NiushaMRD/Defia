@@ -58,7 +58,7 @@ const accessories = [
   {
     id: 6,
     name: "آینه جیبی لوکس",
-    brand: "Daafoli",
+    brand: "Difia",
     slug: "luxury-mirror",
     image: "/e(12).jpg",
     price: "۴۵۰,۰۰۰",

@@ -29,7 +29,7 @@ export default function CheckoutSuccess() {
   useEffect(() => {
     try {
       const savedOrders =
-        localStorage.getItem("daafoli_orders");
+        localStorage.getItem("difia_orders");
 
       if (!savedOrders) {
         setOrder(null);
@@ -165,7 +165,7 @@ export default function CheckoutSuccess() {
           </h1>
 
           <p className="mx-auto mt-4 max-w-xl text-sm leading-7 text-gray-500">
-            از خرید شما از دافولی متشکریم.
+            از خرید شما از دیفیا متشکریم.
             سفارش شما با موفقیت ثبت شده و در حال آماده‌سازی است.
           </p>
 

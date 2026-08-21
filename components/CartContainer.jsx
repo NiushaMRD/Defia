@@ -24,7 +24,7 @@ export default function CartContainer() {
 
     useEffect(() => {
         try {
-            const savedCart = localStorage.getItem("daafoli_cart");
+            const savedCart = localStorage.getItem("difia_cart");
 
             if (!savedCart) {
                 setCart([]);
@@ -49,7 +49,7 @@ export default function CartContainer() {
     const saveCart = (newCart) => {
         try {
             localStorage.setItem(
-                "daafoli_cart",
+                "difia_cart",
                 JSON.stringify(newCart)
             );
 
@@ -73,7 +73,7 @@ export default function CartContainer() {
     useEffect(() => {
         const loadUser = () => {
             try {
-                const savedUser = localStorage.getItem("daafoli_user");
+                const savedUser = localStorage.getItem("difia_user");
 
                 if (!savedUser) {
                     setUser(null);

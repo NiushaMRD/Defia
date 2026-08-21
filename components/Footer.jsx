@@ -35,7 +35,7 @@ const footerLinks = [
     ],
   },
   {
-    title: "دافولی",
+    title: "دیفیا",
     links: [
       {
         title: "درباره ما",
@@ -95,14 +95,14 @@ export default function Footer() {
         <div>
 
           <h2 className="mb-4 text-3xl font-extrabold">
-            Daafoli
+            Difia
           </h2>
 
           <p className="mb-6 leading-8 text-[#E5E5E5]">
             فروشگاه آنلاین محصولات آرایشی، مراقبت پوست و مو،
             عطر و اکسسوری.
             <br />
-            با ما همیشه داف باشید.
+             زیبایی با امضای خودت
           </p>
 
           {/* SOCIAL */}
@@ -111,7 +111,7 @@ export default function Footer() {
 
             <a
               href="#"
-              aria-label="اینستاگرام دافولی"
+              aria-label="اینستاگرام دیفیا"
               className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 transition hover:bg-[#D96C8A]"
             >
               <FaInstagram size={20} />
@@ -119,7 +119,7 @@ export default function Footer() {
 
             <a
               href="#"
-              aria-label="تلگرام دافولی"
+              aria-label="تلگرام دیفیا"
               className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 transition hover:bg-[#D96C8A]"
             >
               <Send size={20} />
@@ -190,13 +190,13 @@ export default function Footer() {
           {/* EMAIL */}
 
           <a
-            href="mailto:info@daafoli.com"
+            href="mailto:info@difia.com"
             className="flex items-center gap-2 transition hover:text-[#D96C8A]"
           >
             <Mail size={18} />
 
             <span>
-              info@daafoli.com
+              info@difia.com
             </span>
           </a>
 
@@ -222,7 +222,7 @@ export default function Footer() {
 
       <div className="border-t border-white/10 py-5 text-center text-sm text-[#E5E5E5]">
 
-         ♥ 2026 Daafoli ♥ با دافولی همیشه داف باشید  ♥
+         ♥ 2026 Difia ♥                      زیبایی با امضای خودت  ♥
 
       </div>
 

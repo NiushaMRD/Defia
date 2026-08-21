@@ -26,7 +26,7 @@ const values = [
   {
     icon: TrendingUp,
     title: "جسارت",
-    text: "دافولی برای دخترهایی است که از متفاوت بودن نمی‌ترسند.",
+    text: "دیفیا برای دخترهایی است که از متفاوت بودن نمی‌ترسند.",
   },
   {
     icon: Heart,
@@ -54,7 +54,7 @@ const features = [
   {
     icon: Sparkles,
     title: "تجربه‌ای متفاوت",
-    text: "دافولی فقط یک فروشگاه نیست؛ قرار است خرید کردن هم بخشی از حس خوب زیبایی باشد.",
+    text: "دیفیا فقط یک فروشگاه نیست؛ قرار است خرید کردن هم بخشی از حس خوب زیبایی باشد.",
   },
 ];
 
@@ -76,18 +76,18 @@ export default function About() {
         <div className="relative mx-auto max-w-5xl text-center">
 
           <span className="text-sm font-bold tracking-wide text-[#8F183D]">
-            درباره دافولی
+            درباره دیفیا
           </span>
 
           <h1 className="mt-5 text-5xl font-black leading-tight text-[#111111] md:text-7xl">
-          مکانی برای 
+          جایی بین تو
             <br />
             <span className="text-[#8F183D]">
-                   بیدار کردن داف درونت      </span>
+             و چیزهایی که تو را می سازد  </span>
           </h1>
 
           <p className="mx-auto mt-7 max-w-2xl text-base leading-9 text-[#333333] md:text-lg">
-            دافولی از یک ایده ساده متولد شد؛
+            دیفیا از یک ایده ساده متولد شد؛
             اینکه زیبایی فقط درباره ظاهر نباشد،
             بلکه درباره اعتمادبه‌نفس، جسارت و
             جرئتِ خودت بودن باشد.
@@ -115,7 +115,7 @@ export default function About() {
                 />
 
                 <p className="mt-5 text-xl font-black text-[#8F183D]">
-                  DAAFOLI
+                  DIFIA
                 </p>
 
               </div>
@@ -126,8 +126,8 @@ export default function About() {
               بعداً تصویر اصلی برند را اینجا قرار بده:
 
               <Image
-                src="/images/about/daafoli.jpg"
-                alt="دافولی"
+                src="/images/about/difia.jpg"
+                alt="دیفیا"
                 fill
                 className="object-cover"
               />
@@ -152,7 +152,7 @@ export default function About() {
             <div className="mt-7 space-y-5 text-base leading-9 text-[#333333]">
 
               <p>
-                دافولی یک برند تازه‌تأسیس و متولدشده از یک ایده است؛
+                دیفیا یک برند تازه‌تأسیس و متولدشده از یک ایده است؛
                 ایده‌ای برای ساختن فضایی که دخترهای نوجوان و جوان
                 بتوانند زیبایی را با سبک و شخصیت خودشان تجربه کنند.
               </p>
@@ -165,8 +165,7 @@ export default function About() {
               </p>
 
               <p className="font-bold text-[#111111]">
-                دافولی یعنی زیبایی با صدایی بلند؛
-             جذاب، جسور و کمی زرشکی.
+                دیفیا یعنی دنیایی که با انتخاب های تو شکل می گیرد
               </p>
 
             </div>
@@ -177,7 +176,7 @@ export default function About() {
 
       </section>
 
-      {/* Why Daafoli */}
+      {/* Why Difia */}
 
       <section className="px-5 py-20 md:py-28">
 
@@ -186,7 +185,7 @@ export default function About() {
           <div className="mb-12 text-center">
 
             <span className="text-sm font-bold text-[#8F183D]">
-              چرا دافولی؟
+              چرا دیفیا؟
             </span>
 
             <h2 className="mt-3 text-3xl font-black md:text-4xl">
@@ -241,7 +240,7 @@ export default function About() {
           <div className="mb-12">
 
             <span className="text-sm font-bold text-[#F8DDE5]">
-              DNA دافولی
+              DNA دیفیا
             </span>
 
             <h2 className="mt-3 text-3xl font-black md:text-4xl">
@@ -298,7 +297,7 @@ export default function About() {
           />
 
           <h2 className="mt-6 text-4xl font-black leading-normal md:text-5xl">
-            آماده‌ای داف‌تر باشی؟
+            آماده‌ای خودت را فریاد بزنی؟
           </h2>
 
           <p className="mt-5 text-base leading-8 text-[#333333]">
@@ -315,7 +314,7 @@ export default function About() {
           </Link>
 
           <p className="mt-8 text-lg font-black text-[#8F183D]">
-            با ما همیشه و همه جا داف باشید
+زیبایی به روایت تو
           </p>
 
         </div>
